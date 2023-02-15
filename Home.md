@@ -48,5 +48,9 @@ Write your Dockerfile as a
 
 	docker rm <contaier-id>
 
+**To remove unused data**
+
+	docker system prune -a
+
 
 Enjoy !!!
